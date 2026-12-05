@@ -6,7 +6,7 @@
 
 <p align="center">
   Notch MacBook Anda jadi pusat kendali. Satu panel yang turun dari notch, berisi
-  musik, acara hari ini, perapian folder, suhu, sistem, timer, dan banyak lagi.
+  musik, acara hari ini, perapian folder, suhu, sistem, timer, AI Chat, dan banyak lagi.
 </p>
 
 <p align="center">
@@ -15,7 +15,8 @@
 </p>
 
 **Semuanya berjalan di Mac Anda.** Tanpa akun, tanpa telemetri, tanpa iklan. Notchi tidak
-menyentuh jaringan kecuali Anda sendiri yang menyalakan pemeriksa versi atau Cuaca.
+menyentuh jaringan kecuali Anda sendiri yang menyalakan pemeriksa versi, Cuaca, atau AI Chat — dan
+AI Chat mengirim pesan langsung ke penyedia pilihan Anda, tidak lewat server Notchi.
 
 <p align="center">
   <img src="gambar/01-sayap-timer.png" alt="Notch yang diam dengan sisa waktu Pomodoro di samping kamera" width="98%">
@@ -52,14 +53,17 @@ yang tetap tersedia.
 | | |
 | --- | --- |
 | **Panel notch** | Diintip saat kursor lewat, dibuka dengan klik, `⌥⌘N`, atau usapan dua jari ke bawah. Di Mac tanpa notch ia jadi pil mengambang di tengah atas layar |
-| **Notch yang diam** | Mengabarkan satu hal pada satu waktu: lagu yang diputar (berwarna sampulnya), sisa waktu Pomodoro, kabel daya yang dicolok, kamera atau mikrofon yang sedang dipakai, headphone Bluetooth yang baru tersambung, perubahan volume, dan unduhan yang selesai. Saat tidak mengabarkan apa pun, ia tersembunyi di balik notch — tidak ikut terpotret, dan tidak ikut meluncur saat Desktop digeser |
+| **Notch yang diam** | Mengabarkan satu hal pada satu waktu: lagu yang diputar (berwarna sampulnya), sisa waktu Pomodoro, kabel daya yang dicolok, kamera atau mikrofon yang sedang dipakai, headphone Bluetooth yang baru tersambung, perubahan volume, unduhan yang selesai, dan rapat daring yang segera dimulai — dengan tombol **Gabung**. Saat tidak mengabarkan apa pun, ia tersembunyi di balik notch — tidak ikut terpotret, dan tidak ikut meluncur saat Desktop digeser |
 | **Dashboard** | Kisi kartu dengan empat profil — Cepat, Kerja, Pribadi, Fokus — berisi musik, acara, pintasan, dan sakelar cepat |
 | **Hari Ini** | Garis waktu satu jalur: acara, pengingat, tugas, dan penanda tidur |
 | **Rapikan** | Pindai folder yang berantakan, tinjau rencananya, rapikan, dan batalkan kapan saja |
 | **Sensor & Sistem** | Suhu tiap sensor dan RPM kipas; CPU, GPU, memori, penyimpanan, jaringan, kesehatan baterai, dan lima proses terberat |
-| **Fokus** | Pomodoro, stopwatch dengan putaran, dan alarm jam yang bisa diketik waktunya |
-| **Papan Klip & Rak** | Riwayat salinan, dan rak tempat berkas yang dijatuhkan ke notch menunggu diseret keluar lagi |
+| **Fokus** | Pomodoro, stopwatch dengan putaran, alarm jam yang bisa diketik waktunya, dan pengingat istirahat mata, bergerak, dan minum |
+| **Papan Klip & Rak** | Riwayat salinan, dan rak tempat berkas yang dijatuhkan ke notch menunggu diseret keluar lagi — foto dan PDF di rak bisa diperkecil |
 | **Bluetooth** | Perangkat yang dipasangkan beserta baterainya |
+| **AI Chat** | Tanya Claude, Gemini, layanan yang kompatibel dengan OpenAI, atau Ollama dari notch, plus mode Terjemah. Bila Claude Code sudah terpasang, AI Chat memakai login-nya — tanpa kunci API |
+| **Claude Code** | Izin dan pertanyaan Claude Code muncul sebagai kartu di notch dan bisa dijawab di situ; notch mengabarkan saat Claude selesai |
+| **Teleprompter** | Naskah yang bergulir tepat di bawah kamera, supaya mata tetap dekat lensa |
 | **Menu Bar** | Menyembunyikan dan menata item menu bar (di macOS 27 fitur ini diurus macOS sendiri) |
 
 Tiap modul bisa dimatikan dan diurutkan ulang di **Pengaturan → Modul**. Panelnya bisa
@@ -140,6 +144,9 @@ Semuanya bisa ditolak; yang mati hanya bagian itu.
 | Automation (Music/Spotify) | Mengendalikan pemutar musik | Saat sumber musik dipatok di Pengaturan |
 | Screen Recording | Menggambar item menu bar yang tersembunyi (Ice Bar) | Saat Ice Bar dinyalakan |
 | Lokasi | Cuaca otomatis | Saat lokasi otomatis dipilih |
+
+AI Chat dan Claude Code tidak meminta izin macOS. Memasang hook Claude Code mengubah
+`~/.claude/settings.json` setelah Anda menekan tombolnya; salinan lamanya disimpan di sebelahnya.
 
 **Tanpa izin sama sekali:** panel dan `⌥⌘N`, suhu dan kipas, modul Sistem dan Bluetooth, dan
 seluruh kabar di notch yang diam selain unduhan — kabel daya, kamera atau mikrofon yang sedang
